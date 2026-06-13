@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Open in Brave Protocol</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+        .test-section {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        a {
+            display: inline-block;
+            margin: 10px 0;
+            padding: 10px 15px;
+            background-color: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 3px;
+        }
+        a:hover {
+            background-color: #45a049;
+        }
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+        .instructions {
+            background-color: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Test Open in Brave Protocol</h1>
+
+    <div class="instructions">
+        <h3>How to use this test file:</h3>
+        <ol>
+            <li>Click one of the test links below</li>
+            <li>If the protocol handler is working, Brave should open with the URL</li>
+            <li>Check the log file at: <code>%TEMP%\open-in-brave-log.txt</code></li>
+            <li>To view the log file, open Windows Run (Win+R) and type: <code>%TEMP%</code></li>
+        </ol>
+    </div>
+
+    <div class="test-section">
+        <h2>Test Link 1: Simple URL</h2>
+        <a href="openbrave:https://www.google.com">Click to open Google in Brave</a>
+    </div>
+
+    <div class="test-section">
+        <h2>Test Link 2: Complex URL</h2>
+        <a href="openbrave:https://www.example.com/page?param=value&test=123">Click to open Example.com in Brave</a>
+    </div>
+
+    <div class="test-section">
+        <h2>What should happen:</h2>
+        <ul>
+            <li>Clicking a link should open Brave browser</li>
+            <li>The URL should load in Brave</li>
+            <li>An entry should appear in the log file</li>
+        </ul>
+
+        <h3>If nothing happens:</h3>
+        <ul>
+            <li>The protocol handler is not registered correctly</li>
+            <li>Check the Windows Registry under <code>HKEY_CLASSES_ROOT\openbrave</code></li>
+            <li>Verify the batch file exists at the path specified in the registry</li>
+            <li>Check if the log file was created (if not, the batch file never ran)</li>
+        </ul>
+    </div>
+
+</body>
+</html>

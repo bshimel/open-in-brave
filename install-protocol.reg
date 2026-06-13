@@ -1,0 +1,15 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\openbrave]
+@="URL:Open in Brave Protocol"
+"URL Protocol"=""
+
+[HKEY_CLASSES_ROOT\openbrave\DefaultIcon]
+@="\"C:\\Program Files\\BraveSoftware\\Brave-Browser\\Application\\brave.exe\",1"
+
+[HKEY_CLASSES_ROOT\openbrave\shell]
+
+[HKEY_CLASSES_ROOT\openbrave\shell\open]
+
+[HKEY_CLASSES_ROOT\openbrave\shell\open\command]
+@="\"C:\\Program Files\\OpenInBrave\\open-in-brave.bat\" \"%1\""
